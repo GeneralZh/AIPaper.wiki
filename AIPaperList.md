@@ -3,9 +3,10 @@
 ***
 
 1. Transformation Networks for Target-Oriented Sentiment Classification∗
-    [Paper](https://arxiv.org/pdf/1805.01086.pdf)
+   
     该文尝试了一种新思路来解决面向评论目标（opinion target）的情感分类任务：用卷积神经网络（CNN）替代基于注意力机制的 RNN 去提取最重要的分类特征。
      Tencent AI Lab 与香港中文大学联合发表于 ACL 2018
+    [Paper](https://arxiv.org/pdf/1805.01086.pdf)
     [GitHub Source](https://github.com/lixin4ever/TNet)
 2. 基于词向量的简单模型：Baseline Needs More Love: On Simple Word-Embedding-Based Models
 and Associated Pooling Mechanisms
