@@ -29,3 +29,5 @@ and Associated Pooling Mechanisms
 7.Hybrid semi-Markov CRF for Neural Sequence Labeling
     [Paper](https://arxiv.org/pdf/1805.03838.pdf)
     [GitHub Source](https://github.com/ZhixiuYe/HSCRF-pytorch)
+8. [Two-Stage Synthesis Networks for Transfer Learning in Machine Comprehension](https://arxiv.org/pdf/1706.09789.pdf)
+9. [Learning Domain-Sensitive and Sentiment-Aware Word Embeddings](https://arxiv.org/pdf/1805.03801.pdf) [GitHub Source](https://github.com/davidgolub/QuestionGeneration)
